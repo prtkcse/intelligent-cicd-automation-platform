@@ -39,9 +39,7 @@
 		<module>reporting-engine</module>
 
 		<module>platform-app</module>
-		<module>common-dto</module>
-		<module>common-events</module>
-		<module>common-exceptions</module>
+		
 	</modules>
 
 	<dependencyManagement>
